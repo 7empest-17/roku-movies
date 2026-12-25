@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "shazam-la-furia-de-los-dioses",
+    "title": "¡Shazam! La furia de los dioses",
+    "hdPosterUrl": "https://image.tmdb.org/t/p/w185/xCxwaQeoIr4FcjlPgHfzog0x4B8.jpg",
+    "description": "",
+    "url": "https://shazam2-02.zonaaps-peliculas7590.workers.dev/0:/0410.mp4",
+    "streamFormat": "mp4"
+  },
+  {
+    "id": "canta-2-sing",
+    "title": "¡Canta! 2: Sing",
+    "hdPosterUrl": "https://image.tmdb.org/t/p/w185/9iIDsw7RJHYU94z7k4mbYP5IlYT.jpg",
+    "description": "",
+    "url": "https://cinebel.cc/HLS/blank.mp4",
+    "streamFormat": "mp4"
+  }
+]
