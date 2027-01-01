@@ -16,11 +16,35 @@
     "streamFormat": "mp4"
   },
   {
+    "id": "ice-age-las-aventuras-de-buck",
+    "title": "La Hera de Hielo: Las aventuras de Buck",
+    "hdPosterUrl": "https://image.tmdb.org/t/p/w185/iDah4ZcDX3F316LcLlmNNAzsRqF.jpg",
+    "description": "",
+    "url": "https://cdn.hadronid.net/hadron.js?partner_id=800&amp;sync=1&amp;url=https%3A%2F%2Fcinebel.cc%2Fjwplayer%2F%3Fsource%3Dhttps%253A%252F%252Fadventure-buck.zonaaps-peliculas7590.workers.dev%252F0%253A%252FLas%252520aventuras%252520de%252520Buck.mp4%26id%3D73%26type%3Dmp4",
+    "streamFormat": "mp4"
+  },
+  {
     "id": "no-game-no-life-zero",
     "title": "No Game No Life: Zero",
     "hdPosterUrl": "https://image.tmdb.org/t/p/w185/nh9idfkptG4qMib1ObRmCuSMC8B.jpg",
     "description": "",
     "url": "https://cinebel.cc/HLS/blank.mp4",
+    "streamFormat": "mp4"
+  },
+  {
+    "id": "junto-a-los-dioses-los-ultimos-49-dias",
+    "title": "Junto A Los Dioses: Los Ultimos 49 Dias",
+    "hdPosterUrl": "https://image.tmdb.org/t/p/w185/jR1oAKk8m71THgpAEWkBkW5mtrr.jpg",
+    "description": "",
+    "url": "https://cdn.hadronid.net/hadron.js?partner_id=800&amp;sync=1&amp;url=https%3A%2F%2Fcinebel.cc%2Fjwplayer%2F%3Fsource%3Dhttps%253A%252F%252Fpelis.zonaaps-company.workers.dev%252F0%253A%252FJunto%252520a%252520los%252520Dioses%252520-%25252049%252520dias%252FVideo%252FSD%252520-%252520360.mp4%26id%3D755%26type%3Dmp4",
+    "streamFormat": "mp4"
+  },
+  {
+    "id": "junto-a-los-dioses-los-dos-mundos",
+    "title": "Junto a los Dioses: Los dos mundos",
+    "hdPosterUrl": "https://image.tmdb.org/t/p/w185/hEuIC6M7PnBewZo91DrRr3RIXYx.jpg",
+    "description": "",
+    "url": "https://cdn.hadronid.net/hadron.js?partner_id=800&amp;sync=1&amp;url=https%3A%2F%2Fcinebel.cc%2Fjwplayer%2F%3Fsource%3Dhttps%253A%252F%252Fpelis.zonaaps-company.workers.dev%252F0%253A%252FJunto%252520a%252520los%252520Dioses%252520-%252520Los%252520dos%252520Mundos%252FVideo%252FSD%252520-%252520360.mp4%26id%3D760%26type%3Dmp4",
     "streamFormat": "mp4"
   },
   {
@@ -44,7 +68,7 @@
     "title": "¡Shazam! La furia de los dioses",
     "hdPosterUrl": "https://image.tmdb.org/t/p/w185/xCxwaQeoIr4FcjlPgHfzog0x4B8.jpg",
     "description": "",
-    "url": "https://shazam2-02.zonaaps-peliculas7590.workers.dev/0:/0410.mp4",
+    "url": "https://cdn.hadronid.net/hadron.js?partner_id=800&amp;sync=1&amp;url=https%3A%2F%2Fcinebel.cc%2Fjwplayer%2F%3Fsource%3Dhttps%253A%252F%252Fshazam2-02.zonaaps-peliculas7590.workers.dev%252F0%253A%252F0410.mp4%26id%3D908%26type%3Dmp4",
     "streamFormat": "mp4"
   },
   {
@@ -53,6 +77,14 @@
     "hdPosterUrl": "https://image.tmdb.org/t/p/w185/lyP4WNmUiiOgl4g2z7ywE0z6SGF.jpg",
     "description": "",
     "url": "https://cinebel.cc/HLS/blank.mp4",
+    "streamFormat": "mp4"
+  },
+  {
+    "id": "pinocho-de-guillermo-del-toro",
+    "title": "Pinocho de Guillermo del Toro",
+    "hdPosterUrl": "https://image.tmdb.org/t/p/w185/hVa3OCfwqFm6K3Sk6IF68cYr7uk.jpg",
+    "description": "",
+    "url": "https://cdn.hadronid.net/hadron.js?partner_id=800&amp;sync=1&amp;url=https%3A%2F%2Fcinebel.cc%2Fjwplayer%2F%3Fsource%3Dhttps%253A%252F%252Fpinocho2.zonaaps-peliculas7590.workers.dev%252F0%253A%252FPinocho%252520de%252520guillermo%252520720p.mp4%26id%3D932%26type%3Dmp4",
     "streamFormat": "mp4"
   },
   {
